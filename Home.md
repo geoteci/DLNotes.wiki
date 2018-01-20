@@ -9,3 +9,4 @@ ogn: https://github.com/lmb-freiburg/ogn [Caffe, ShapeNet-Car,build/tools/caffe;
 https://github.com/geopavlakos/c2f-vol-train/
 
 COCO: 
+ShapeNet: http://shapenet.cs.stanford.edu/shapenet/obj-zip/
