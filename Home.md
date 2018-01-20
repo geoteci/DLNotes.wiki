@@ -6,5 +6,6 @@ ocnet: https://github.com/griegler/octnet [Torch (Lua), ModelNet10, example/01_c
 
 ogn: https://github.com/lmb-freiburg/ogn [Caffe, ShapeNet-Car,build/tools/caffe; FILE (.ot)] \
 
+https://github.com/geopavlakos/c2f-vol-train/
 
 COCO: 
