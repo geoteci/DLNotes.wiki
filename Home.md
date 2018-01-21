@@ -11,3 +11,5 @@ https://github.com/geopavlakos/c2f-vol-train/
 COCO: http://cocodataset.org/
 PASCAL Visual Object Classes: http://host.robots.ox.ac.uk/pascal/VOC/voc2011/
 ShapeNet: http://shapenet.cs.stanford.edu/shapenet/obj-zip/
+Human3.6m: https://vision.imar.ro/human3.6m/
+HumanEva: http://humaneva.is.tue.mpg.de/
