@@ -8,5 +8,6 @@ ogn: https://github.com/lmb-freiburg/ogn [Caffe, ShapeNet-Car,build/tools/caffe;
 
 https://github.com/geopavlakos/c2f-vol-train/
 
-COCO: 
+COCO: http://cocodataset.org/
+PASCAL Visual Object Classes: http://host.robots.ox.ac.uk/pascal/VOC/voc2011/
 ShapeNet: http://shapenet.cs.stanford.edu/shapenet/obj-zip/
